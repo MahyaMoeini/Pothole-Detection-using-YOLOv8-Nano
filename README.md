@@ -390,44 +390,6 @@ Therefore, it evaluates bounding-box localization more strictly than `mAP@0.50`.
 
 ---
 
-# Precision-Recall Curve
-
-The Precision-Recall curve illustrates the relationship between Precision and Recall.
-
-![Precision Recall Curve](outputs/pothole_yolov8n/PR_curve.png)
-
-A better model attempts to achieve both high Precision and high Recall.
-
----
-
-# F1-Confidence Curve
-
-The F1 score combines Precision and Recall.
-
-![F1 Confidence Curve](outputs/pothole_yolov8n/F1_curve.png)
-
-This graph is useful for identifying an appropriate confidence threshold for inference.
-
----
-
-# Precision-Confidence Curve
-
-The Precision-Confidence curve shows how Precision changes as the detection confidence threshold increases.
-
-![Precision Confidence Curve](outputs/pothole_yolov8n/P_curve.png)
-
-Higher confidence thresholds generally result in fewer detections but can improve Precision.
-
----
-
-# Recall-Confidence Curve
-
-![Recall Confidence Curve](outputs/pothole_yolov8n/R_curve.png)
-
-Increasing the confidence threshold generally decreases Recall because more low-confidence detections are discarded.
-
----
-
 # Confusion Matrix
 
 The confusion matrix generated during validation is shown below.
@@ -514,8 +476,6 @@ The first test prediction is stored in:
 runs/detect/predict/
 ```
 
-If the output image is named `images.jpg`, it can be displayed as:
-
 ![Pothole Detection Example 1](runs/detect/predict/images.jpg)
 
 The predicted bounding boxes indicate the regions that YOLOv8 identifies as potholes.
@@ -530,25 +490,7 @@ The second prediction was generated in:
 runs/detect/predict-2/
 ```
 
-The original local Windows path was:
-
-```text
-D:\Intership\Tasks\Task-12\NNDL\Q2\pothole_yolov8_project_light\runs\detect\predict-2
-```
-
-For GitHub and README files, only the relative project path is required:
-
-```text
-runs/detect/predict-2/
-```
-
-To display the second prediction, use the actual output filename inside this directory:
-
-```markdown
-![Pothole Detection Example 2](runs/detect/predict-2/<second_output_image>.jpg)
-```
-
-Replace `<second_output_image>.jpg` with the exact filename stored in the `predict-2` directory.
+![Pothole Detection Example 2](runs/detect/predict-2/test.jpg)
 
 ---
 
@@ -561,19 +503,6 @@ These files are located in:
 ```text
 outputs/pothole_yolov8n/
 ```
-
-Important visualizations include:
-
-```text
-results.png
-PR_curve.png
-F1_curve.png
-P_curve.png
-R_curve.png
-confusion_matrix.png
-```
-
-They are directly embedded in this README to make the model behavior and evaluation results easier to inspect.
 
 ---
 
